@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(25, 25, 168);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+     
+}
+h1{
+    font-weight: bolder;
+}
+#Todo-Container{
+    width: 400px;
+    margin: 120px auto;
+    padding: 10px 12px;
+    box-shadow: 0 0 15px 1px #ffff;
+    border-radius: 10px;
+    border: 2px dashed #000;
+    background: #ffffff;
+    color: black;
+    text-align: center;
+}
+input{
+    width: 250px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #000;
+   
+}
+#add-todo{
+     width: 80px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+#add-todo:hover{
+    background-color: blue;
+    color: #ffffff;
+    transition: 0.5s ease;
+
+}
+li{
+    list-style: none;
+    text-align: left;
+}
+.DeleteButton{
+    color: white;
+    background: #000;
+    border: none;
+    margin-left: 30px;
+    padding: 7px;
+    border-radius: 5px;
+}
