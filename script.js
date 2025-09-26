@@ -22,7 +22,7 @@ function addTask()  {
 // delete button
 
 let deletebtn = document.createElement("button")
-let deleteText = document.createTextNode("Delete")
+let deleteText = document.createTextNode("Delete" )
 deletebtn.appendChild(deleteText)
 console.log(deletebtn)
 
