@@ -5,6 +5,7 @@ function addTask()  {
 
     if (todoValue.trim() === ""){
         alert("Please Write a Task")
+        return;
     }
 
     // add class using js
@@ -18,8 +19,9 @@ function addTask()  {
 
     // reset after Task add
     todoData.value = ""
+    
      
-// delete button
+// delete button 
 
 let deletebtn = document.createElement("button")
 let deleteText = document.createTextNode("Delete" )
@@ -34,4 +36,33 @@ deletebtn.addEventListener("click", () => {
     listItem.remove();
 });
 deletebtn.setAttribute("class","DeleteButton")
+
+
+ // Edit button
+    let editbtn = document.createElement("button");
+    let editText = document.createTextNode("Edit");
+    editbtn.appendChild(editText);
+    listItem.appendChild(editbtn);
+
+    editbtn.addEventListener("click", () => {
+        let newValue = prompt("Enter new value:", todoValue);
+        if (newValue !== null && newValue.trim() !== "") {
+            list.textContent = newValue;
+        }
+    });
+
+    editbtn.setAttribute("class", "EditButton");
+
+
+
 }
+
+// deleteAll button
+let deleteAll = document.getElementById("deleteAll");
+
+deleteAll.addEventListener("click", () => {
+    let todoListData = document.getElementById("todo-list");
+    todoListData.innerHTML = "";
+});
+
+// deleteAll button
