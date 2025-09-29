@@ -19,7 +19,7 @@ h1{
     text-align: center;
 }
 input{
-    width: 250px;
+    width: 200px;
     padding: 10px;
     border-radius: 20px;
     border: 1px solid #000;
@@ -49,4 +49,20 @@ li{
     margin-left: 30px;
     padding: 7px;
     border-radius: 5px;
+}
+#deleteAll{
+ color: rgb(216, 197, 197);
+    background: #030c83;
+    border: none;
+    margin-left: 3px;
+    padding: 9px;
+    border-radius: 20px;
+}
+.EditButton{
+    color: rgb(255, 255, 255);
+    background: #030c83;
+    border: none;
+    margin-left: 3px;
+    padding: 9px;
+    border-radius: 20px;
 }
